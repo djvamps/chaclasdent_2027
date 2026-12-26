@@ -8,11 +8,18 @@ import {
 } from "lucide-react";
 import type { ServiceItem, Specialist, NavLink } from "@/types";
 
+export const SOCIAL_LINKS = {
+  facebook: "https://facebook.com/tu-pagina",
+  instagram: "https://instagram.com/tu-usuario",
+  tiktok: "https://tiktok.com/@tu-usuario",
+  youtube: "https://youtube.com/@tu-canal",
+};
+
 export const CLINIC_INFO = {
   name: "ChaclasDent",
   initials: "CD",
   phone: "+962 280 194",
-  phoneHref: "tel:+12025550185",
+  phoneHref: "tel:+051962280194",
   email: "chacladent@gmail.com",
   emailHref: "mailto:support@example.com",
   address: "Av. Nicolás Ayllon 801 - 3 piso , Chaclacayo, Peru",
@@ -101,4 +108,44 @@ export const BOOKING_OPTIONS = [
   "Blanqueamiento Dental",
   "Implantes Dentales",
   "Ortodoncia Invisible",
+];
+
+export interface TikTokTestimonial {
+  id: string;
+  patientName: string;
+  treatment: string;
+  quote: string;
+  thumbnail: string;
+  tiktokVideoId: string;
+  tiktokUrl: string;
+}
+
+export const TIKTOK_TESTIMONIALS: TikTokTestimonial[] = [
+  {
+    id: "t1",
+    patientName: "Valeria R.",
+    treatment: "Blanqueamiento Dental",
+    quote: "Cero sensibilidad y el cambio se notó desde la primera sesión.",
+    thumbnail: "/testimonials/chaclas1.jpg",
+    tiktokVideoId: "7722692809752431893",
+    tiktokUrl: "https://www.tiktok.com/@chaclasdent/video/7722692809752431893",
+  },
+  {
+    id: "t2",
+    patientName: "Belen C.",
+    treatment: "Ortodoncia Invisible",
+    quote: "Controles rápidos y alineadores súper cómodos.",
+    thumbnail: "/testimonials/chaclas2.jpg",
+    tiktokVideoId: "7721898495384374548",
+    tiktokUrl: "https://www.tiktok.com/@chaclasdent/video/7721898495384374548",
+  },
+  {
+    id: "t3",
+    patientName: "Marco M.",
+    treatment: "Endodoncia sin Dolor",
+    quote: "Entré con nervios y salí sin molestias, todo bien explicado.",
+    thumbnail: "/testimonials/chaclas3.jpg",
+    tiktokVideoId: "7689980796467367188",
+    tiktokUrl: "https://www.tiktok.com/@chaclasdent/video/7689980796467367188",
+  },
 ];
