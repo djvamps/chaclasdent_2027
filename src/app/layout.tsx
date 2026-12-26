@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -66,7 +67,13 @@ export default function RootLayout({
             </Script>
           </>
         )}
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
+        <SmoothScrollProvider>
+          {children}
+          <WhatsAppButton
+            phoneNumber="51962280194"
+            message="Hola ChaclasDent, me gustaría agendar una cita."
+          />
+        </SmoothScrollProvider>
       </body>
     </html>
   );
